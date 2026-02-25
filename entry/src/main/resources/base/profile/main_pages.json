@@ -1,0 +1,16 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/IfPage",
+    "pages/ForEachPage",
+    "pages/HomePage",
+    "pages/StylesPage",
+    "pages/ExtendPage",
+    "pages/BuilderPage1",
+    "pages/BuilderPage2",
+    "pages/BuilderParam1",
+    "pages/BuilderParam2",
+    "pages/BuilderParam3",
+    "pages/CommentPage"
+  ]
+}
